@@ -1,5 +1,7 @@
 # TisteltiPlates
 
+**Versión actual: 0.9.1.** Integra la PR #5 de Iván: visibilidad y posicionamiento de controles en jugadores enemigos, con restauración de la interfaz nativa. Se mantienen los ajustes y funcionalidades de 0.9.0. Pendiente de comprobación visual en WoW Forever. Tag estable: `v0.9.1`.
+
 Addon para WoW Forever (interfaz 16001). La versión **0.9.0** integra la base **0.8.10.2**, los cambios de colores, controles y solo nombres, y la configuración unificada.
 
 Abre **Opciones → AddOns → TisteltiPlates**. Allí están las pestañas General, Apariencia, Comportamiento, PvP y Avanzado, con desplazamiento vertical. La entrada **TisteltiPlates → Alitas y mazmorras** ofrece acceso directo a los ámbitos, los estilos y sus alitas. No requiere escribir comandos.
@@ -22,7 +24,7 @@ La serie 0.x continúa en desarrollo; este cambio de comportamiento se publica c
 | --- | --- | --- | --- |
 | Versión estable | `0.9.0` | `v0.9.0` | Release |
 
-El repositorio usa `.pkgmeta`, con `LEEME.txt` como changelog, y no contiene un workflow de GitHub Actions que genere versiones automáticamente.
+El repositorio usa `.pkgmeta`, con `LEEME.txt` como changelog. Para 0.9.1, GitHub Actions ejecuta las pruebas Lua y crea el paquete y la release estable al integrar en main si las pruebas pasan.
 
 Al publicar, deben coincidir el commit elegido, la versión del TOC, las notas y el tag. Crear un tag nuevo sobre el commit aprobado; no mover ni reutilizar `v0.8.10.1` o `v0.8.10.2`. La conexión y los disparadores configurados en CurseForge deben comprobarse allí: no están definidos completamente en este repositorio.
 
