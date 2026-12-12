@@ -1,3 +1,14 @@
+TISTELTIPLATES 0.9.1 — VERSIÓN ESTABLE
+
+CORRECCIONES DE CONTROLES (CC) EN JUGADORES ENEMIGOS — PR #5 DE IVÁN
+- Los indicadores de CC se anclan junto al nivel nativo y se dibujan por encima del borde de jugador y del arte PvP.
+- Se recupera la lista nativa de controles en PvP de mundo abierto, respetando la configuración del cliente y las restricciones de combate.
+- Campos de batalla y arenas conservan la ruta nativa; se restauran visibilidad, anclajes y niveles al desactivar el addon.
+- Se mantienen las funcionalidades de 0.9.0, incluida la ampliación al pasar el cursor y las alitas.
+- Validación visual en WoW Forever pendiente; las pruebas automatizadas no sustituyen esa comprobación.
+
+HISTORIAL 0.9.0
+
 TISTELTIPLATES 0.9.0 — VERSIÓN ESTABLE CON CAMBIOS INCOMPATIBLES
 
 RECUPERACIÓN DE ALITAS Y DIAGNÓSTICO
